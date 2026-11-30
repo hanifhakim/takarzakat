@@ -1,21 +1,21 @@
 {
-  "diperbarui": "2026-11-23",
+  "diperbarui": "2026-11-30",
   "emas24": {
-    "nilai": 2116480,
+    "nilai": 2173839,
     "satuan": "Rp/gram",
     "dasar": "Harga emas dunia (spot) 24K: USD/troy oz × kurs USD/IDR ÷ 31,1035",
-    "sumber": "gold-api.com (XAU 3.604,55 USD/oz) × Frankfurter/ECB (18.263)",
+    "sumber": "gold-api.com (XAU 3.679,07 USD/oz) × Frankfurter/ECB (18.378)",
     "url": "https://api.gold-api.com/price/XAU",
-    "tanggal": "2026-11-23",
+    "tanggal": "2026-11-30",
     "catatan": "Cadangan bila /api/harga gagal. Di situs, angka ini diganti harga live."
   },
   "perak": {
-    "nilai": 24726,
+    "nilai": 26142,
     "satuan": "Rp/gram",
     "dasar": "Harga perak dunia (spot)",
-    "sumber": "gold-api.com (XAG 42,11 USD/oz) × Frankfurter/ECB (18.263)",
+    "sumber": "gold-api.com (XAG 44,24 USD/oz) × Frankfurter/ECB (18.378)",
     "url": "https://api.gold-api.com/price/XAG",
-    "tanggal": "2026-11-23"
+    "tanggal": "2026-11-30"
   },
   "emasAntam": {
     "nilai": 2509000,
